@@ -21,6 +21,12 @@ export default function Navbar() {
 
         <div className="flex items-center gap-2.5">
           <a
+            href="/ansa-studio"
+            className="px-3.5 py-1.5 rounded-full bg-[#f5f5f7] hover:bg-zinc-200 border border-zinc-200 text-zinc-950 text-xs font-medium transition-colors"
+          >
+            ANSA Studio
+          </a>
+          <a
             href="#studio-demo"
             className="px-3.5 py-1.5 rounded-full bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-medium transition-colors"
           >
