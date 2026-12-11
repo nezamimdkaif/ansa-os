@@ -1,0 +1,19 @@
+{
+ "drone": "Josh Sorenson \u00b7 CC0 \u00b7 Wikimedia Commons",
+ "humanoid": "Willy Jackson \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "quadruped": "Jonte \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "arm": "Oleg Yunakov \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "mobile_manip": "Auledas \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+ "balancer": "Medelen8 \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+ "boat": "John Gray/NOAA \u00b7 Public domain \u00b7 Wikimedia Commons",
+ "underwater": "Yoleeth \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "quad_x": "Commanderbryce \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "octo_x": "Trydence \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "fixed_wing": "Haraldskinnemoen \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "flying_wing": "Mohsen Ataei \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+ "tiltrotor": "Korea Aerospace Research Institute \u00b7 KOGL Type 1 \u00b7 Wikimedia Commons",
+ "tailsitter": "Defense Advanced Research Projects Agency \u00b7 Public domain \u00b7 Wikimedia Commons",
+ "heli": "Grayclarke \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+ "mpu6050": "Nevit Dilmen \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+ "dshot_esc": "Shatton8111 \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons"
+}

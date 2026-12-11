@@ -11,6 +11,7 @@ COPY server/package*.json ./
 RUN npm ci --omit=dev
 COPY server/ ./
 COPY --from=builder /app/client/dist ./public
+COPY --from=builder /app/client/src/data ./shared
 
 EXPOSE 3000
 ENV NODE_ENV=production

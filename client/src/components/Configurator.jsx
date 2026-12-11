@@ -102,7 +102,8 @@ export default function Configurator({ onOpenLightbox }) {
     fetch('/api/catalog')
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
-        if (data?.vehicles && data?.boards && data?.sensors) {
+        // The server now serves the ANSA Studio catalog (different shape); only use the old one.
+        if (data?.vehicles && data?.boards?.[0]?.vehicles && data?.sensors?.[0]?.vehicles) {
           setVehicles(data.vehicles);
           setBoards(data.boards);
           setSensorsList(data.sensors);
